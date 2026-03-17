@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="back.AppHost/back.AppHost.csproj" />
+  <Project Path="back.ServiceDefaults/back.ServiceDefaults.csproj" />
+  <Project Path="OidcLogin/OidcLogin.csproj" />
+</Solution>
